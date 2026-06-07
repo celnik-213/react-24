@@ -1,0 +1,9 @@
+Rozdział 24
+
+Zadanie 1 — Teoria 
+
+Prawdziwy backend oferuje bezpieczeństwo, walidację danych i logikę biznesową, podczas gdy json-server to tylko narzędzie symulujące bazę, w którym każdy może czytać i modyfikować dane.
+Kiedy powinniśmy użyć prawdziwego backendu:
+1.Sklep internetowy, bramką płatności,
+2.Dziennik elektroniczny, ochrona danych oraz autoryzacja
+3.Komunikator internetowy, działanie w czasie rzeczywistym 
